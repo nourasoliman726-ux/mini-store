@@ -1,0 +1,277 @@
+
+
+
+.hhh{
+    
+    background: #D8D8D8;
+  
+}
+
+.xxx{
+    height: 200px;
+    margin-top: 80px;
+    
+}
+.clor{
+
+
+    color: #71717196;
+    text-align: center;
+  
+}
+
+.mod{
+margin-left: 70px;
+margin-right: 70px;
+margin-bottom: 100px;
+}
+.take{
+  margin-right: 70px;
+}
+.take h4{
+  color: #242526;
+}
+.take A{
+  color: #212529;
+
+}
+
+
+.iphone{
+  color: #4c4e50;
+  font-size: large;
+}
+
+
+
+.price{
+
+  color: #72AEC8;
+}
+
+.singel{
+  background: #D8D8D8;
+   margin-bottom: 130px;
+}
+
+
+.OFF{
+  color: #242526cb;
+ 
+}
+
+
+.shop{
+font-family: 'Times New Roman', Times, serif;
+  font-size: 60px;
+}
+
+.play{
+  color: #3a3a3abd;
+  padding-top: 15px;
+}
+
+.pl{
+  color: #131518f3;
+  padding-top: 0%;
+  
+}
+
+.lat{
+  padding-right: 580px;
+  margin-left: 142px;
+
+
+
+}
+
+
+.some{
+  text-align: center;
+}
+
+.star{
+  height: 200;font-family: Arial, Helvetica, sans-serif;
+  font-weight: bold;
+  margin-bottom: 80px;
+}
+
+.sub{
+  height: 180px;
+  background: #3A3A3A;
+  margin-left: 70px;
+  margin-right: 70px;
+  color: #deddddcf;
+}
+
+
+.lor{
+  padding-left: 30px;
+  padding-top: 70px;
+}
+
+.ips{
+  padding-right: 30px;
+  padding-top: 70px;
+  
+}
+
+
+.last{
+  margin-top: 80px;
+  margin-left: 70px;
+  margin-right: 70px;
+}
+
+.last h4{
+  margin-bottom: 20px;
+}
+
+
+.your{
+  margin: 70px;
+  
+}
+.pra{
+  color: #2125299c;
+}
+
+.cop{
+  color: #3a3a3a9c;
+}
+
+footer{
+  margin: 15px;
+  margin-left: 80px;
+}
+
+.blow{
+  background: #ffffff;
+ height: 40px;
+
+ 
+ 
+ 
+
+}
+
+.tatal{
+  background: #070f17;
+ margin-left: 70px;
+ margin-right: 60px;
+  height: 150px;
+  
+}
+
+.ta{
+  padding-top: 30px;
+  text-align: center;
+  color: #ffffff88;
+  align-items: center;
+  
+}
+
+
+
+
+
+
+.nn{
+  color: #ffffffa7;
+  padding: 40px;
+}
+
+.fo{
+  padding-top: 60px;
+}
+.my{
+  color: #000000c7;
+  font-size: 10px;
+  margin-top: 20PXP;
+  margin-left: 50%;
+  
+
+}
+
+.PP{
+  color: #525a61ab;
+  font-size: 50PX;
+  margin-left: 50%;
+}
+
+
+.st{
+  margin-left: 48%;
+  color: rgb(35, 151, 197);
+  margin-bottom: 60px;
+}
+
+
+.ALI{
+  color: rgba(0, 0, 0, 0.79);
+   
+
+}
+
+.nu{
+  color: #0080ff;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+:root {
+  /* ========== Bootstrap Override Colors ========== */
+
+  /* Primary */
+  --bs-primary: #72AEC8;
+  --bs-primary-rgb: 114,174,200;
+
+  /* Secondary */
+  --bs-secondary: #717171;
+  --bs-secondary-rgb: 113,113,113;
+
+  /* Dark and Light */
+  --bs-dark: #212529;
+  --bs-dark-rgb: 33,37,41;
+
+  --bs-light: #f8f9fa;
+  --bs-light-rgb: 248,249,250;
+
+  /* Body */
+  --bs-body-bg: #FFFFFF;
+  --bs-body-color: #000000;
+
+  /* Gray scale mapped */
+  --bs-gray-100: #F3F3F3;
+  --bs-gray-300: #D8D8D8;
+  --bs-gray-500: #AEAEAE;
+  --bs-gray-800: #3A3A3A;
+
+  /* Custom Colors connected to Bootstrap */
+  --bs-info: #EDF1F3;
+  --bs-info-rgb: 237,241,243;
+
+  --bs-warning: #D7DDDF;
+  --bs-warning-rgb: 215,221,223;
+
+  --bs-danger: #131814;
+  --bs-danger-rgb: 19,24,20;
+
+  /* Swiper / Extra custom */
+  --swiper-theme-color: #4A4A4A;
+  --swiper-pagination-color: #4A4A4A;
+}
